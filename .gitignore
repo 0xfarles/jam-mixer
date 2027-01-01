@@ -1,0 +1,25 @@
+# Swift Package Manager & Xcode
+.build/
+.swiftpm/
+Packages/
+DerivedData/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+build/
+
+# macOS
+.DS_Store
+
+# Local audio recordings, renders, and screenshots (never commit media)
+*.wav
+*.flac
+*.aif
+*.aiff
+*.caf
+*.mp3
+*.m4a
+*.png
+recordings/
+renders/
+captures/
